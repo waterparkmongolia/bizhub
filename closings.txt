@@ -1,0 +1,131 @@
+34:    </div>
+42:    <div className="text-orange-600 font-black text-xs mb-2 tracking-[0.2em] uppercase">ХУВИЛБАР {number}</div>
+45:  </div>
+215:                </div>
+219:                </div>
+224:                      <div className="bg-gray-800 text-white w-6 h-6 flex items-center justify-center font-black text-xs">1.0</div>
+226:                    </div>
+234:                  </div>
+238:                      <div className="bg-orange-600 text-black w-6 h-6 flex items-center justify-center font-black text-xs italic">2.0</div>
+240:                    </div>
+248:                  </div>
+252:                      <div className="bg-orange-600 text-black w-6 h-6 flex items-center justify-center font-black text-xs italic">3.0</div>
+254:                    </div>
+262:                  </div>
+266:                      <div className="bg-orange-600 text-black w-6 h-6 flex items-center justify-center font-black text-xs italic animate-pulse">4.0</div>
+268:                    </div>
+276:                  </div>
+277:                </div>
+292:                </div>
+293:              </div>
+342:                </div>
+345:                  <div className="w-8 h-8 bg-gray-800 rounded-sm flex items-center justify-center font-black text-white text-lg">1</div>
+347:                </div>
+353:                  </div>
+373:                        </div>
+377:                  </div>
+391:                </div>
+406:                </div>
+407:              </div>
+465:                </div>
+468:                  <div className="w-8 h-8 bg-orange-600 rounded-sm flex items-center justify-center font-black text-black text-lg">3</div>
+470:                </div>
+494:                        </div>
+499:                </div>
+521:                  </div>
+522:                </div>
+523:              </div>
+575:                </div>
+579:                </div>
+592:                </div>
+598:                  </div>
+599:                  <div className="text-xl md:text-4xl font-black text-white/20">:</div>
+603:                  </div>
+604:                  <div className="text-xl md:text-4xl font-black text-white/20">:</div>
+608:                  </div>
+609:                  <div className="text-xl md:text-4xl font-black text-white/20">:</div>
+613:                  </div>
+614:                </div>
+637:                  </div>
+638:                </div>
+639:              </div>
+706:            <div className="w-10 h-10 md:w-14 md:h-14 bg-orange-600 rounded flex items-center justify-center font-black text-black text-xl md:text-3xl shadow-lg shadow-orange-600/20">B</div>
+709:            </div>
+710:          </div>
+713:              <div className="w-2 h-2 bg-orange-600 rounded-full animate-pulse"></div>
+715:            </div>
+720:          </div>
+721:        </div>
+742:                </div>
+743:                <div className="text-3xl sm:text-4xl md:text-7xl font-black text-white/10 pt-1 leading-none">:</div>
+747:                </div>
+748:                <div className="text-3xl sm:text-4xl md:text-7xl font-black text-white/10 pt-1 leading-none">:</div>
+752:                </div>
+753:                <div className="text-3xl sm:text-4xl md:text-7xl font-black text-white/10 pt-1 leading-none">:</div>
+757:                </div>
+758:              </div>
+779:                  <div className="bg-white text-black px-6 md:px-8 py-2 md:py-3 rounded-sm font-black text-4xl md:text-6xl">-90%</div>
+783:                  </div>
+784:                </div>
+785:              </div>
+787:          </div>
+788:        </div>
+800:              </div>
+801:            </div>
+806:            </div>
+807:          </div>
+834:          </div>
+835:        </div>
+843:            <div className="text-5xl md:text-[12rem] font-black text-white tracking-tighter uppercase leading-none opacity-[0.03] absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 select-none whitespace-nowrap z-0">EVOLUTION</div>
+847:          </div>
+852:              <div className="absolute -right-8 -top-8 text-white/5 font-black text-9xl italic group-hover:text-white/10 transition-colors">1.0</div>
+854:                <div className="inline-block bg-white text-black px-4 py-1 text-[10px] font-black uppercase tracking-[0.2em] mb-8">Уламжлалт</div>
+863:                  </div>
+870:                      </div>
+874:                  </div>
+876:              </div>
+877:            </div>
+881:              <div className="absolute -right-8 -top-8 text-orange-600/10 font-black text-9xl italic group-hover:text-orange-600/20 transition-colors">2.0</div>
+883:                <div className="inline-block bg-orange-600 text-black px-4 py-1 text-[10px] font-black uppercase tracking-[0.2em] mb-8">Орчин үе</div>
+892:                  </div>
+899:                      </div>
+902:                  </div>
+912:                    </div>
+918:              </div>
+919:            </div>
+920:          </div>
+921:        </div>
+930:              <div className="inline-block bg-black text-white px-4 py-1.5 text-xs font-black uppercase tracking-[0.3em] mb-4">Pilot Program</div>
+932:            </div>
+941:                <div className="text-6xl md:text-8xl font-black text-black tracking-tighter mb-4 italic">3.6M+</div>
+954:                <div className="text-6xl md:text-8xl font-black text-orange-600 tracking-tighter mb-4 italic">38.9M+</div>
+960:            </div>
+961:          </div>
+962:        </div>
+974:              </div>
+993:              </div>
+994:            </div>
+998:                <div className="text-[8px] md:text-[10px] font-black uppercase tracking-[0.3em] md:tracking-[0.4em] mb-1 md:mb-2 opacity-60">Хязгаарлагдмал</div>
+999:                <div className="text-2xl md:text-3xl font-black uppercase tracking-tighter">Одоо бүртгүүлэх</div>
+1000:              </div>
+1004:            </div>
+1005:          </div>
+1006:        </div>
+1023:                </div>
+1030:                </div>
+1031:              </div>
+1032:            </div>
+1036:                <div className="text-[10px] text-gray-600 uppercase font-black tracking-widest">Байршил</div>
+1040:                </div>
+1041:              </div>
+1043:                <div className="text-[10px] text-gray-600 uppercase font-black tracking-widest">Платформ</div>
+1044:                <div className="text-xl md:text-2xl font-bold text-white tracking-tighter">DADDYDEVELOPER.DEV</div>
+1045:              </div>
+1049:              </div>
+1050:            </div>
+1051:          </div>
+1056:            </div>
+1060:            </div>
+1061:          </div>
+1062:        </div>
+1064:    </div>
